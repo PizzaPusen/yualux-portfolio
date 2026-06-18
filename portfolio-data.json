@@ -1,0 +1,2026 @@
+{
+  "id": "5ff01456-473f-400b-8f7e-938da85369c8",
+  "title": "影视作品集",
+  "language": "zh",
+  "theme": "dark",
+  "templateId": "cinema-editorial",
+  "director": {
+    "name": "原路映画 × 披萨Pusen",
+    "bio": "披萨Pusen （汤普森）  \nBase 杭州/上海\n独立电影人 / 导演/ 编剧 / 摄影指导  / AIGC视觉艺术家",
+    "teamMembers": [
+      {
+        "id": "a9bca6b8-f14a-4766-85c5-1ebb9c91f1c9",
+        "name": "披萨Pusen",
+        "role": ""
+      },
+      {
+        "id": "43f57b11-fa94-46d1-8cc2-1cc3b6253081",
+        "name": "",
+        "role": ""
+      }
+    ],
+    "nameEn": "YUALUX",
+    "bioEn": "字节跳动CAPCUT签约导演 / 欧洲区CPP超创 / LIBTV合作导演\n毕业于浙江传媒学院电影导演系，曾就读于意大利国家电影学院电影制作专业。\n来自福建厦门，海风赋予了我影像中最初的浪漫底色，我始终致力于捕捉生活中那些被忽视的瞬间。\n作为一名独立电影人，在从传统实拍向 AIGC 领域跨越的过程中，我召集了一群有着天马行空想象力的伙伴，在杭州创立了原路映画 Yuanlux【杭州数字经济人才集聚点签约工作室，滨江区创新人才扶持计划入选项目】\n致力于做全宇宙最有趣的电影。",
+    "awards": "世界人工智能电影节（WAiFF）中国区 · 最佳先锋实践奖 \n\n韩国人工智能电影节（KACF，2026）· 最佳影片银奖 & 最佳导演提名 \n\n巴厘岛国际AI电影节（BIAIFF，2026）· 最佳影片提名 & 官方入围 \n\n上海国际电影节·WIP创投单元·官方入围\n\n好莱坞人工智能电影节 · 最佳影片提名 \n\n爱智岛AI创造营 · 最佳剧情片 Top 5 \n\nAI 动画短片《远行》：爱XIA创 x Tapnow 黑客松 · 厦门站 - 铜奖\n\n韩国仁川国际短片电影节IIFF / Incheon International Short Film Festival · 主竞赛  -  最佳影片\n\n墨西哥国际短片电影节（MCFF）· 官方入围\n\n澳门国际电影节 · 短片单元单元入围\n",
+    "contact": "Thompson030609@gmail.com",
+    "portrait": {
+      "id": "b2a29969-7411-4b20-b966-1025c45163ec",
+      "fileId": "7971a893-ceec-4f64-a5c4-11c642d3946e",
+      "role": "portrait",
+      "url": "assets/7971a893-ceec-4f64-a5c4-11c642d3946e.jpg",
+      "crop": {
+        "x": 0.021875,
+        "y": 0,
+        "width": 0.95625,
+        "height": 1,
+        "zoom": 1,
+        "aspectRatio": 0.75
+      }
+    }
+  },
+  "films": [
+    {
+      "id": "4c89ce05-88d6-4708-9333-259fe85c1673",
+      "order": 0,
+      "title": "两个男人的十五分钟",
+      "synopsis": "澳门国际电影节·短片单元入围",
+      "layoutVariant": "default",
+      "stills": [
+        {
+          "id": "8fcafa54-387d-41a9-9173-de27cab440d5",
+          "fileId": "795c4995-4411-4f1c-9e58-b9dcd3a7b603",
+          "role": "still",
+          "url": "assets/795c4995-4411-4f1c-9e58-b9dcd3a7b603.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "2467c592-81e8-4eaf-9fcf-3a247017a0cd",
+          "fileId": "496efeda-7a2e-479a-a236-b7192904fbd4",
+          "role": "still",
+          "url": "assets/496efeda-7a2e-479a-a236-b7192904fbd4.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "79d393aa-c2ba-4627-8b85-fcb55009d0f5",
+          "fileId": "446bd5d1-dc13-4853-a027-4a5c63e2b783",
+          "role": "still",
+          "url": "assets/446bd5d1-dc13-4853-a027-4a5c63e2b783.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "2bdf91b7-dfd9-43bf-b585-aeea124da321",
+          "fileId": "82a35f63-4d61-48b5-8fec-d23f928e8015",
+          "role": "still",
+          "url": "assets/82a35f63-4d61-48b5-8fec-d23f928e8015.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "8503ef26-e8b2-4eec-9dd4-6f9aa7550db4",
+          "fileId": "1e69ade8-15fe-4780-bd7b-08795d870751",
+          "role": "still",
+          "url": "assets/1e69ade8-15fe-4780-bd7b-08795d870751.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "938ab8ca-63c8-4e9c-856b-49f1af208121",
+          "fileId": "c1228d9b-d34b-4653-ad27-0d873c8738ae",
+          "role": "still",
+          "url": "assets/c1228d9b-d34b-4653-ad27-0d873c8738ae.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        }
+      ],
+      "festivalLogos": [],
+      "behindTheScenes": [],
+      "workCategoryId": "467d2931-be4b-4884-8cc8-9644aa762e76",
+      "titleEn": "Fifteen Minutes, Two Men",
+      "year": "2025",
+      "logline": "发车前的十五分钟，于女友私奔的少年，在车站遇见了一个神似父亲的男人。\nFifteen minutes before departure, the teenager who eloped with his girlfriend met a strange man at the station.",
+      "genre": "剧情片",
+      "poster": {
+        "id": "96089eea-2696-4730-a1dd-9f3eb57e291d",
+        "fileId": "12858a0d-3416-49f4-a939-525df0e88292",
+        "role": "poster",
+        "url": "assets/12858a0d-3416-49f4-a939-525df0e88292.jpg",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 0.7408854166666666,
+          "height": 1,
+          "zoom": 0.92,
+          "aspectRatio": 1.7777777777777777
+        }
+      }
+    },
+    {
+      "id": "1e62638a-90f7-4364-81aa-75c11d0cf018",
+      "order": 1,
+      "title": "海中央的岛雾气缠身",
+      "synopsis": "上海国际电影节WIP创投单元入围作品",
+      "layoutVariant": "default",
+      "stills": [
+        {
+          "id": "0f6f1524-fb49-42f8-9eb0-2c5a4d64beb2",
+          "fileId": "9e89e980-4f7e-42c7-853a-a864b1eb4940",
+          "role": "still",
+          "url": "assets/9e89e980-4f7e-42c7-853a-a864b1eb4940.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "2a801c89-4730-4fee-ba00-ad696ec02c83",
+          "fileId": "b79ddea7-51a8-42d3-9214-45fb20160ec0",
+          "role": "still",
+          "url": "assets/b79ddea7-51a8-42d3-9214-45fb20160ec0.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "bdd62ce5-fda0-4688-9267-701054ebdda0",
+          "fileId": "15a37b7d-cede-411d-9fba-d9b2e049f3c9",
+          "role": "still",
+          "url": "assets/15a37b7d-cede-411d-9fba-d9b2e049f3c9.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "59341ac6-e0b2-426e-908d-ce59faf34b04",
+          "fileId": "0c6426a4-259e-41a1-8f95-a08d3729f840",
+          "role": "still",
+          "url": "assets/0c6426a4-259e-41a1-8f95-a08d3729f840.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "19e0b7da-7958-42bd-bbf8-aff6e2152b3e",
+          "fileId": "f799782c-8f2a-4553-9cce-74491ebdbcb1",
+          "role": "still",
+          "url": "assets/f799782c-8f2a-4553-9cce-74491ebdbcb1.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "df3e1f6b-14b6-4d48-919d-c1c72a906c30",
+          "fileId": "cb2d6180-09b4-4d97-aa54-694caf85d962",
+          "role": "still",
+          "url": "assets/cb2d6180-09b4-4d97-aa54-694caf85d962.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        }
+      ],
+      "festivalLogos": [],
+      "behindTheScenes": [],
+      "workCategoryId": "467d2931-be4b-4884-8cc8-9644aa762e76",
+      "titleEn": "The Island in the Middle of the Sea is Enveloped in Mist",
+      "logline": "阿琳毕业后，决定离开养育她多年并充满过世父亲记忆的小岛。\nAfter graduating, Arlene decided to leave the island where she lived for many years, but had to confront the memory of her deceased father.",
+      "poster": {
+        "id": "24730431-7ac5-47ff-9976-64348648a963",
+        "fileId": "f49742bb-2b3f-4bf1-b737-6138e9b71434",
+        "role": "poster",
+        "url": "assets/f49742bb-2b3f-4bf1-b737-6138e9b71434.jpg",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 0.9915966386554622,
+          "height": 1,
+          "zoom": 1,
+          "aspectRatio": 1.7777777777777777
+        }
+      }
+    },
+    {
+      "id": "682b4121-a4c5-4d37-bd73-b3c7dea3eb1d",
+      "order": 2,
+      "title": "灭点",
+      "synopsis": "韩国仁川国际电影节 —— 主竞赛最佳影片 Best Short Film\n墨西哥国际短片电影节 —— 官方入围 Official Selection",
+      "layoutVariant": "default",
+      "stills": [
+        {
+          "id": "d2f8f61a-a4fa-4a82-85a6-c46226423f7e",
+          "fileId": "c95348aa-6e72-4a75-b2c2-a3b7a865bb5c",
+          "role": "still",
+          "url": "assets/c95348aa-6e72-4a75-b2c2-a3b7a865bb5c.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "a6a8cbae-1ae4-4946-9dfa-cd904d4533c2",
+          "fileId": "395764e7-ec08-424c-9fa0-1736326debce",
+          "role": "still",
+          "url": "assets/395764e7-ec08-424c-9fa0-1736326debce.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "4ee0dc5f-40da-4633-9ed8-24f909ef56d4",
+          "fileId": "5172b70c-72fe-4238-a494-17c775292f7f",
+          "role": "still",
+          "url": "assets/5172b70c-72fe-4238-a494-17c775292f7f.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "97ffe39d-fffb-4cff-a118-89f626875528",
+          "fileId": "3f42b154-a9fa-4211-a50d-2fcc184a71a5",
+          "role": "still",
+          "url": "assets/3f42b154-a9fa-4211-a50d-2fcc184a71a5.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "c345b887-4cd2-4a18-b9ca-df9ac2f4357f",
+          "fileId": "75bf681c-ba53-4540-824b-9044918a2e93",
+          "role": "still",
+          "url": "assets/75bf681c-ba53-4540-824b-9044918a2e93.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "b59ad818-0bec-46d0-927c-191fe81abbbc",
+          "fileId": "ef46fea7-f90d-4a8f-9da2-70ae015cfafa",
+          "role": "still",
+          "url": "assets/ef46fea7-f90d-4a8f-9da2-70ae015cfafa.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        }
+      ],
+      "festivalLogos": [],
+      "behindTheScenes": [],
+      "workCategoryId": "467d2931-be4b-4884-8cc8-9644aa762e76",
+      "logline": "马航失事的那个夜晚，一个男人找到了他的发小，一个男孩爱上了一个女孩。\nOn the night of the Malaysia Airlines crash, a man found his childhood friend, and a boy fell in love with a girl.",
+      "titleEn": "Vanishing Point",
+      "poster": {
+        "id": "e10a381b-47d6-44d0-b1ed-059c223eb39b",
+        "fileId": "f28ca04b-4cb5-436b-aa73-3d2a246dcffb",
+        "role": "poster",
+        "url": "assets/f28ca04b-4cb5-436b-aa73-3d2a246dcffb.jpg",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "zoom": 1,
+          "aspectRatio": 1.7777777777777777
+        }
+      },
+      "year": "2023",
+      "genre": "剧情长片",
+      "videoUrl": "https://www.xinpianchang.com/a13551884?channel=copyLink&from=webShare"
+    },
+    {
+      "id": "49aa7e91-08a6-4a6d-8d2a-50cf1f5b2bd5",
+      "order": 3,
+      "title": "自由脑",
+      "synopsis": "2024 Asian Music Industry Festival 最佳原创音乐作品",
+      "layoutVariant": "default",
+      "stills": [
+        {
+          "id": "b6f3fe56-84e1-4c0b-9633-7a51f6ecd30e",
+          "fileId": "ea70fb12-826b-448f-b69b-1ecb3a0c4ff7",
+          "role": "still",
+          "url": "assets/ea70fb12-826b-448f-b69b-1ecb3a0c4ff7.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "b961069b-947c-430d-a046-9df2553fca1b",
+          "fileId": "afd461dd-2e4c-411c-b852-daa61a2f0e25",
+          "role": "still",
+          "url": "assets/afd461dd-2e4c-411c-b852-daa61a2f0e25.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "2b2025e0-76e0-4ce7-8c15-27cfde721c87",
+          "fileId": "fbe7e044-91fa-405e-b1d0-167bf9fd9ba6",
+          "role": "still",
+          "url": "assets/fbe7e044-91fa-405e-b1d0-167bf9fd9ba6.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "e96ca4b8-7ff7-4ad9-abba-d8dba706c0a6",
+          "fileId": "26029cf2-fcdd-4c11-ade1-900d7fb382e8",
+          "role": "still",
+          "url": "assets/26029cf2-fcdd-4c11-ade1-900d7fb382e8.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "2ee5787c-2e77-43bc-a78f-a3ac01308806",
+          "fileId": "397e706f-74c9-442f-a71c-4b6a13fde8de",
+          "role": "still",
+          "url": "assets/397e706f-74c9-442f-a71c-4b6a13fde8de.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "afb8fd7e-d70a-4c1f-ac5e-0aa8c516ef9c",
+          "fileId": "c5f4c9df-3725-46b3-84be-e2349836b87b",
+          "role": "still",
+          "url": "assets/c5f4c9df-3725-46b3-84be-e2349836b87b.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        }
+      ],
+      "festivalLogos": [],
+      "behindTheScenes": [],
+      "workCategoryId": "467d2931-be4b-4884-8cc8-9644aa762e76",
+      "logline": "在赛博朋克的世界观叙事下，我们通过极致的视觉调度与动态剪辑，构建出灵魂与机器共鸣的视觉景观。团队将叙事张力与音乐节奏进行“镜像式”匹配，以先锋的视效叙事探讨了数字时代下自由意志的归宿，是在MV赛道对叙事影像的极致追求。",
+      "poster": {
+        "id": "9d7822e7-fadd-4e95-975e-d8c17cd5138b",
+        "fileId": "4e6ac6d5-edca-4366-821c-3cf03a6c7797",
+        "role": "poster",
+        "url": "assets/4e6ac6d5-edca-4366-821c-3cf03a6c7797.jpg",
+        "crop": {
+          "x": 0,
+          "y": 0.27361111111111114,
+          "width": 1,
+          "height": 0.4222222222222222,
+          "zoom": 1,
+          "aspectRatio": 1.7777777777777777
+        }
+      },
+      "year": "2023",
+      "genre": "MV"
+    },
+    {
+      "id": "9974708a-0fa3-4d03-9283-55da02eaebcf",
+      "order": 4,
+      "title": "一个问题的答案",
+      "synopsis": "获世界人工智能电影节(WAIFF)中国区“最佳先锋实践奖”\n韩国人工智能电影节(KACF)“最佳影片银奖”及“最佳导演提名”\n巴厘岛国际AI电影节（BIAIFF)最佳影片提名\n好莱坞人工智能电影节 最佳影片提名\n爱智岛AI创造营 最佳剧情片Top5\n香港国际AI电影节 官方入围",
+      "layoutVariant": "default",
+      "stills": [
+        {
+          "id": "26ab94ba-4afd-4666-b64d-5dbc12057585",
+          "fileId": "81cd5e88-e9d5-4d71-8bba-e06f5dbd8677",
+          "role": "still",
+          "url": "assets/81cd5e88-e9d5-4d71-8bba-e06f5dbd8677.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "a3af11d9-2205-4d69-beb6-3340af4a119f",
+          "fileId": "8997c236-7084-49b6-92e4-22999c5fc7c7",
+          "role": "still",
+          "url": "assets/8997c236-7084-49b6-92e4-22999c5fc7c7.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "a7a85f33-6460-403c-b330-a0a15bd1e2e2",
+          "fileId": "51c6778f-4913-4e52-b699-96138f29916e",
+          "role": "still",
+          "url": "assets/51c6778f-4913-4e52-b699-96138f29916e.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "2a1491bf-1a02-40e4-b54d-4b9aad368632",
+          "fileId": "de54184a-3423-4c5e-8c14-0d33428f8d3d",
+          "role": "still",
+          "url": "assets/de54184a-3423-4c5e-8c14-0d33428f8d3d.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "b9a46888-ab0b-426c-8023-99c55617934b",
+          "fileId": "002aa092-38ba-4738-894a-64d4a9994aec",
+          "role": "still",
+          "url": "assets/002aa092-38ba-4738-894a-64d4a9994aec.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "1fc50a7c-e474-461b-8af5-37a59d848dd6",
+          "fileId": "932feac2-a3cd-484c-9341-bf9648acc453",
+          "role": "still",
+          "url": "assets/932feac2-a3cd-484c-9341-bf9648acc453.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        }
+      ],
+      "festivalLogos": [],
+      "behindTheScenes": [],
+      "workCategoryId": "36748623-a785-4a4d-94cb-c0038b56ba64",
+      "logline": "在极致高效的未来，猫咪的集体“大辞职”导致社会瘫痪，人类荒诞地追寻文明终极答案....",
+      "credits": "",
+      "poster": {
+        "id": "0ffe8d93-1eab-4ecd-b095-903fa2ac423c",
+        "fileId": "7a57e913-0e62-4589-9f83-1bca0036b994",
+        "role": "poster",
+        "url": "assets/7a57e913-0e62-4589-9f83-1bca0036b994.jpg",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "zoom": 1,
+          "aspectRatio": 1.7777777777777777
+        }
+      },
+      "year": "2025",
+      "genre": "动画/AIGC",
+      "videoUrl": "https://www.xinpianchang.com/a13666110?channel=copyLink&from=webShare"
+    },
+    {
+      "id": "f94d8c0a-b5de-4293-8768-c66c67ac4745",
+      "order": 5,
+      "title": "虫和鱼",
+      "synopsis": "香港AI国际电影节 首届官方入围",
+      "layoutVariant": "default",
+      "stills": [
+        {
+          "id": "1986d26b-80e7-4b32-ba30-5fbaabae36ed",
+          "fileId": "c9244d7d-df24-44c3-8363-3f7fef069db0",
+          "role": "still",
+          "url": "assets/c9244d7d-df24-44c3-8363-3f7fef069db0.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "5c55dc27-fc1d-4175-952d-3c2fdfdf85d8",
+          "fileId": "90dd9dd5-5a24-4c19-9af3-3d9effee8ea3",
+          "role": "still",
+          "url": "assets/90dd9dd5-5a24-4c19-9af3-3d9effee8ea3.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "ae4d3dbc-03eb-4b8e-af04-a1309b05c712",
+          "fileId": "6f1ccad1-64be-4d4f-9d96-9f0a7758667e",
+          "role": "still",
+          "url": "assets/6f1ccad1-64be-4d4f-9d96-9f0a7758667e.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "0bb200cf-29c2-4a61-98a4-ccbf82f7c107",
+          "fileId": "fce18bae-ccba-48cb-b12c-891bf98e4c17",
+          "role": "still",
+          "url": "assets/fce18bae-ccba-48cb-b12c-891bf98e4c17.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "c19fac04-6877-4834-b88d-dd265ff399e0",
+          "fileId": "f8fb935d-692e-47fe-9932-f5a3f7a8504e",
+          "role": "still",
+          "url": "assets/f8fb935d-692e-47fe-9932-f5a3f7a8504e.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "cb110efe-302c-447f-8b0c-0162c8b68cc3",
+          "fileId": "4c60e260-a89a-4e34-b237-e43ca0ce16f1",
+          "role": "still",
+          "url": "assets/4c60e260-a89a-4e34-b237-e43ca0ce16f1.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        }
+      ],
+      "festivalLogos": [],
+      "behindTheScenes": [],
+      "workCategoryId": "36748623-a785-4a4d-94cb-c0038b56ba64",
+      "titleEn": "Pests and Fish",
+      "year": "2026",
+      "genre": "实验/故事片",
+      "logline": "一个关于人的意识在某个临界时刻散入众生，最终再也 无法拼回自己的探寻历程。试图捕捉那个恍惚的瞬间，借一个关于苍蝇和木鱼的简单故事，试图丈量宇宙中喧嚣与存在之间的界限。\nThis is an odyssey of human consciousness scattering into the collective soul at a critical threshold, eventually losing the ability to piece itself back together. Through a minimalist fable of a fly and a wooden fish, the film captures that fleeting moment of trance, attempting to measure the thin line between the world's cacophony and the essence of existence.",
+      "poster": {
+        "id": "b613d5f2-d9f2-445a-b815-1718f0fbed8d",
+        "fileId": "e1ec9690-99c1-4daa-b2b9-138b98976c62",
+        "role": "poster",
+        "url": "assets/e1ec9690-99c1-4daa-b2b9-138b98976c62.jpg",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "zoom": 1,
+          "aspectRatio": 1.7777777777777777
+        }
+      },
+      "videoUrl": "https://www.xinpianchang.com/a13656787?channel=copyLink&from=webShare"
+    },
+    {
+      "id": "eec66eaf-5785-4f9a-a0c8-9aa0e1b59009",
+      "order": 6,
+      "title": "玉阙",
+      "synopsis": "",
+      "layoutVariant": "default",
+      "stills": [
+        {
+          "id": "5975ddaf-3dd1-41f5-918d-9fc7f4672caa",
+          "fileId": "19875243-ce20-4a9b-a1d4-35ee1e80e5a1",
+          "role": "still",
+          "url": "assets/19875243-ce20-4a9b-a1d4-35ee1e80e5a1.jpg",
+          "crop": {
+            "x": 0.069921875,
+            "y": 0,
+            "width": 0.908984375,
+            "height": 0.9090277777777778,
+            "zoom": 1.1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "e318d9e7-c185-4449-a86c-a42f1330887d",
+          "fileId": "c46d16a0-8380-4f91-8fd7-47e3b0eca682",
+          "role": "still",
+          "url": "assets/c46d16a0-8380-4f91-8fd7-47e3b0eca682.jpg",
+          "crop": {
+            "x": 0.067578125,
+            "y": 0,
+            "width": 0.92578125,
+            "height": 0.9256944444444445,
+            "zoom": 1.08,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "b7797b66-af3e-452a-b06b-1758e1add361",
+          "fileId": "2c27c781-482c-4464-9352-38bb5207d156",
+          "role": "still",
+          "url": "assets/2c27c781-482c-4464-9352-38bb5207d156.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "0d80bc7e-add0-42f0-b41d-f42536d9d99b",
+          "fileId": "1f65ede0-14d1-4890-a42e-e28fe6f10b9f",
+          "role": "still",
+          "url": "assets/1f65ede0-14d1-4890-a42e-e28fe6f10b9f.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "e825d90b-83a1-4705-b66d-932265caa233",
+          "fileId": "54e2568a-7d88-41ca-9efa-f18c17117f23",
+          "role": "still",
+          "url": "assets/54e2568a-7d88-41ca-9efa-f18c17117f23.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "b121da36-993b-48f7-a553-6d5bd67f8ef5",
+          "fileId": "d2fc63ad-ab25-448d-9abb-044466d83850",
+          "role": "still",
+          "url": "assets/d2fc63ad-ab25-448d-9abb-044466d83850.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        }
+      ],
+      "festivalLogos": [],
+      "behindTheScenes": [],
+      "workCategoryId": "36748623-a785-4a4d-94cb-c0038b56ba64",
+      "titleEn": "Jade Palace",
+      "year": "2025",
+      "genre": "古装/剧情",
+      "poster": {
+        "id": "a3dec074-ebab-4f4e-87db-794d7c68a821",
+        "fileId": "32e6f0a2-7f77-4280-add2-91359e90cee9",
+        "role": "poster",
+        "url": "assets/32e6f0a2-7f77-4280-add2-91359e90cee9.jpg",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1,
+          "zoom": 1,
+          "aspectRatio": 1.7777777777777777
+        }
+      },
+      "logline": "以AIGC技术构建权谋交织的清宫图景，通过电影级的视觉预演，深度还原深宫权斗下的情感沉浮与时代质感。\nLeveraging AIGC technology to construct a visually cinematic landscape of Qing Dynasty intrigue, delivering a profound portrayal of emotional turmoil and power struggles within the deep palace."
+    },
+    {
+      "id": "769a73a1-e1ff-4790-bead-04f8d1488757",
+      "order": 7,
+      "title": "公主请自重",
+      "synopsis": "芒果台2025年度S级AIGC影视互动影视游戏",
+      "layoutVariant": "default",
+      "stills": [
+        {
+          "id": "98d5cfed-48af-4841-8b07-41c419e19c0e",
+          "fileId": "821f93fd-c052-48ec-85ee-f8834ebdbd5a",
+          "role": "still",
+          "url": "assets/821f93fd-c052-48ec-85ee-f8834ebdbd5a.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "492ab067-4dda-4e50-9e6e-e8dc44542a38",
+          "fileId": "41ff16da-3416-4d2b-aa4c-1a5a1a29533a",
+          "role": "still",
+          "url": "assets/41ff16da-3416-4d2b-aa4c-1a5a1a29533a.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "0504e364-c653-4935-9067-15e7f3109262",
+          "fileId": "4dcfd212-8600-446a-9bbe-e72c1afe0591",
+          "role": "still",
+          "url": "assets/4dcfd212-8600-446a-9bbe-e72c1afe0591.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "eb22ca60-5ac2-41b7-9ba0-3a9db9e5a3c5",
+          "fileId": "c9704050-fe2f-40da-aeb4-f7db289bded1",
+          "role": "still",
+          "url": "assets/c9704050-fe2f-40da-aeb4-f7db289bded1.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "19aa8cd1-a44c-4b0c-bdbc-27fb9cb6dcf2",
+          "fileId": "a94e6b0f-ab93-45fb-89d1-43351e474a0f",
+          "role": "still",
+          "url": "assets/a94e6b0f-ab93-45fb-89d1-43351e474a0f.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "c6dc77b1-69d3-4042-bd56-701806194aa8",
+          "fileId": "6432345e-8e27-4807-a03a-8b0669af13a2",
+          "role": "still",
+          "url": "assets/6432345e-8e27-4807-a03a-8b0669af13a2.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        }
+      ],
+      "festivalLogos": [],
+      "behindTheScenes": [],
+      "workCategoryId": "36748623-a785-4a4d-94cb-c0038b56ba64",
+      "logline": "一个宁国公主，为了母皇的病，而前往异国寻找栖星....\nA princess of Ningguo, for the sake of her mother's illness, went to a foreign country to find a habitat star......\n",
+      "poster": {
+        "id": "c4f2a8cf-b1f6-4dc1-ad63-652675dc543e",
+        "fileId": "db34d991-6c0c-4bc5-bdea-f1a12a12319f",
+        "role": "poster",
+        "url": "assets/db34d991-6c0c-4bc5-bdea-f1a12a12319f.jpg",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1,
+          "zoom": 1,
+          "aspectRatio": 1.7777777777777777
+        }
+      },
+      "videoUrl": "https://www.mgtv.com/b/805027/23754981.html?fpa=se&lastp=so_result"
+    },
+    {
+      "id": "4a71f650-d125-420a-ba3e-69f206fd9215",
+      "order": 8,
+      "title": "棋友",
+      "synopsis": "原路映画与智元机器人 (Agibot) 达成战略联动，共同定制的前沿科技TVC。\n我们摒弃了传统的叙事视角，转而采用AIGC动态视觉，将冰冷的机械逻辑与棋盘上的博弈哲学深度嵌套，以“人机对弈”为载体，探索通用人工智能 (AGI) 语境下情感共鸣与技术温情的本质。",
+      "layoutVariant": "default",
+      "stills": [
+        {
+          "id": "d13272a1-7da5-4bc8-a3aa-a96fa0fc0792",
+          "fileId": "3eba88a8-55e2-4de2-bd83-f2c71129bf6e",
+          "role": "still",
+          "url": "assets/3eba88a8-55e2-4de2-bd83-f2c71129bf6e.jpg",
+          "crop": {
+            "x": 0.1041820873427091,
+            "y": 0.058223684210526316,
+            "width": 0.847520355292376,
+            "height": 0.8473684210526315,
+            "zoom": 1.18,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "181650ca-1381-41e2-83e7-b410a3edf092",
+          "fileId": "c152bfb1-7f4a-4d30-b2c9-4bc2f943bbea",
+          "role": "still",
+          "url": "assets/c152bfb1-7f4a-4d30-b2c9-4bc2f943bbea.jpg",
+          "crop": {
+            "x": 0.14526276831976315,
+            "y": 0.11546052631578947,
+            "width": 0.7692450037009623,
+            "height": 0.7690789473684211,
+            "zoom": 1.3,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "82f2dc59-416c-4f7b-8197-9255e4ff03de",
+          "fileId": "1562efbc-e027-4308-9f26-8e82dcd8fa5b",
+          "role": "still",
+          "url": "assets/1562efbc-e027-4308-9f26-8e82dcd8fa5b.jpg",
+          "crop": {
+            "x": 0.091015625,
+            "y": 0.03888888888888889,
+            "width": 0.908984375,
+            "height": 0.9090277777777778,
+            "zoom": 1.1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "ae37235d-f35d-402b-a5c4-5728d8147774",
+          "fileId": "46bde235-da90-4029-8cd7-7cd9a3866540",
+          "role": "still",
+          "url": "assets/46bde235-da90-4029-8cd7-7cd9a3866540.jpg",
+          "crop": {
+            "x": 0.1154700222057735,
+            "y": 0.12927631578947368,
+            "width": 0.862139156180607,
+            "height": 0.8621710526315789,
+            "zoom": 1.16,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "fa7fb310-edbf-449d-be65-716683801352",
+          "fileId": "d2087dad-94b5-4d6b-808d-f1ca7b312dad",
+          "role": "still",
+          "url": "assets/d2087dad-94b5-4d6b-808d-f1ca7b312dad.jpg",
+          "crop": {
+            "x": 0.085546875,
+            "y": 0.13402777777777777,
+            "width": 0.833203125,
+            "height": 0.8333333333333334,
+            "zoom": 1.2,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "800483e9-6e7f-463f-8427-4c8548c085b9",
+          "fileId": "e04903a0-7b73-406e-9374-1657e35d0448",
+          "role": "still",
+          "url": "assets/e04903a0-7b73-406e-9374-1657e35d0448.jpg",
+          "crop": {
+            "x": 0.05703125,
+            "y": 0.09305555555555556,
+            "width": 0.746484375,
+            "height": 0.7465277777777778,
+            "zoom": 1.34,
+            "aspectRatio": 1.7777777777777777
+          }
+        }
+      ],
+      "festivalLogos": [],
+      "behindTheScenes": [],
+      "workCategoryId": "a50bd929-f0e2-423c-b5d8-30e6fb51c7c5",
+      "titleEn": "Check",
+      "year": "2025",
+      "logline": "一个老男人，重新走回了他征战半生的棋桌，但曾经的棋友都已离去，而智元机器人的出现，让他重新找回了流逝的时光。\nAn old man went back to the chess table where he fought for half his life, but all his former chess friends had left, and the appearance of robots made him rediscover the lost time.",
+      "poster": {
+        "id": "a92c33aa-5669-4e96-8da3-d29a8b6004d9",
+        "fileId": "278cee2b-2cd4-4e94-b222-200551064ffc",
+        "role": "poster",
+        "url": "assets/278cee2b-2cd4-4e94-b222-200551064ffc.jpg",
+        "crop": {
+          "x": 0,
+          "y": 0.07175925925925926,
+          "width": 1,
+          "height": 0.75,
+          "zoom": 1,
+          "aspectRatio": 1.7777777777777777
+        }
+      }
+    },
+    {
+      "id": "c5a79744-b571-42bb-99a6-e7cef6b5a010",
+      "order": 9,
+      "title": "乐见英国",
+      "synopsis": "由中国驻英国大使馆与全球音乐厂牌新元素音乐 New Element Music联合发起\n本项目作为新春主旋律音乐短片，以《山海经》意象为叙事基石，通过AIGC工业化流程将传统民乐与伦敦都市景观进行超现实拼贴，打造出东西方文化共振的沉浸式新年序曲。",
+      "layoutVariant": "default",
+      "stills": [
+        {
+          "id": "7f3425f8-be8f-4946-b060-d5848e486a8d",
+          "fileId": "b7365693-18c7-4342-aa7a-3faaac3dc790",
+          "role": "still",
+          "url": "assets/b7365693-18c7-4342-aa7a-3faaac3dc790.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "6fb90edb-ede8-43bb-af81-91a40a19d41b",
+          "fileId": "7a5bbf7d-6875-4b69-9dda-03ce3f04081c",
+          "role": "still",
+          "url": "assets/7a5bbf7d-6875-4b69-9dda-03ce3f04081c.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "e34cb69e-3a7c-4518-8e82-fda083561b18",
+          "fileId": "ed20c4bc-4659-4770-ae4c-8adf32b92736",
+          "role": "still",
+          "url": "assets/ed20c4bc-4659-4770-ae4c-8adf32b92736.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "509ef7f1-5e2c-4e0e-88e0-c24fca9093f7",
+          "fileId": "a6da3e0f-5874-49d9-8db5-eac68815f9f7",
+          "role": "still",
+          "url": "assets/a6da3e0f-5874-49d9-8db5-eac68815f9f7.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "51f43abd-f941-4cfd-bdef-d35d0cbed29b",
+          "fileId": "2aadad4c-cd5c-46fd-81f3-812b614b7bb6",
+          "role": "still",
+          "url": "assets/2aadad4c-cd5c-46fd-81f3-812b614b7bb6.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "0ace3b0b-39da-45d6-a042-beb82f82a5fb",
+          "fileId": "4254d1f0-6c32-450a-ab07-10fa7b213689",
+          "role": "still",
+          "url": "assets/4254d1f0-6c32-450a-ab07-10fa7b213689.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        }
+      ],
+      "festivalLogos": [],
+      "behindTheScenes": [],
+      "workCategoryId": "a50bd929-f0e2-423c-b5d8-30e6fb51c7c5",
+      "titleEn": "Echos of Spring ",
+      "logline": "在远古东方森林中，万物感知到新年脚步临近，神兽组装起横跨山河的巨型古筝，琴音跨越重洋在伦敦奏响，实现传统与现代和谐共鸣。\nIn an ancient forest of the Far East, all living things sensed the approaching New Year. Mythical creatures assembled a gigantic zither spanning mountains and rivers across China. The music traveled across the oceans, resonating in London, creating a New Year's overture that harmoniously blended city, nature, tradition, and modernity.",
+      "genre": "广告/音乐短片",
+      "year": "2026",
+      "poster": {
+        "id": "61d1aa70-c1f4-48a5-8ea8-59361b36ab75",
+        "fileId": "ca7091c6-d216-4f17-8b2b-9225bdbce28e",
+        "role": "poster",
+        "url": "assets/ca7091c6-d216-4f17-8b2b-9225bdbce28e.jpg",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1,
+          "zoom": 1,
+          "aspectRatio": 1.7777777777777777
+        }
+      },
+      "videoUrl": "https://www.xinpianchang.com/a13627631?from=private_pwd&pwd=pzm7 密码：pzm7"
+    },
+    {
+      "id": "cb0a4a2d-bdd0-4525-b508-21d6b0bb5c4d",
+      "order": 10,
+      "title": "翻转童年",
+      "synopsis": "",
+      "layoutVariant": "default",
+      "stills": [
+        {
+          "id": "fc614f5a-a879-47fa-a508-02f85aa57611",
+          "fileId": "207494eb-192e-47df-9ab3-9b693a5d64c8",
+          "role": "still",
+          "url": "assets/207494eb-192e-47df-9ab3-9b693a5d64c8.jpg",
+          "crop": {
+            "x": 0.1228719467061436,
+            "y": 0.05263157894736842,
+            "width": 0.8771280532938565,
+            "height": 0.8769736842105263,
+            "zoom": 1.14,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "29f4e7f7-f520-4d60-ba66-6de89c6e4594",
+          "fileId": "047b76b4-dc1c-4afa-b946-307286d6b852",
+          "role": "still",
+          "url": "assets/047b76b4-dc1c-4afa-b946-307286d6b852.jpg",
+          "crop": {
+            "x": 0.14378238341968913,
+            "y": 0.04572368421052632,
+            "width": 0.8197631384159881,
+            "height": 0.8197368421052632,
+            "zoom": 1.22,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "b0d41ecc-167b-4393-8334-6c4c5dcce06d",
+          "fileId": "d52391ed-6935-472f-9b83-afc69a708280",
+          "role": "still",
+          "url": "assets/d52391ed-6935-472f-9b83-afc69a708280.jpg",
+          "crop": {
+            "x": 0.13786084381939304,
+            "y": 0,
+            "width": 0.862139156180607,
+            "height": 0.8621710526315789,
+            "zoom": 1.16,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "d04053b0-ec26-4a01-b674-900429a9c15d",
+          "fileId": "a3ac7894-5bdc-4ab8-9f6c-e103dd1dcd97",
+          "role": "still",
+          "url": "assets/a3ac7894-5bdc-4ab8-9f6c-e103dd1dcd97.jpg",
+          "crop": {
+            "x": 0.05181347150259067,
+            "y": 0.13782894736842105,
+            "width": 0.862139156180607,
+            "height": 0.8621710526315789,
+            "zoom": 1.16,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "99ae1f00-9d7b-4c0d-9875-684ca201b2a1",
+          "fileId": "2347b9d3-61a7-4cd8-9ea4-7a083fe851a0",
+          "role": "still",
+          "url": "assets/2347b9d3-61a7-4cd8-9ea4-7a083fe851a0.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "83650148-da32-47d8-84b2-f3c9035f118c",
+          "fileId": "34729603-d317-4e3c-87d8-ec85613e68bb",
+          "role": "still",
+          "url": "assets/34729603-d317-4e3c-87d8-ec85613e68bb.jpg",
+          "crop": {
+            "x": 0.1189859363434493,
+            "y": 0,
+            "width": 0.8332716506291635,
+            "height": 0.8332236842105263,
+            "zoom": 1.2,
+            "aspectRatio": 1.7777777777777777
+          }
+        }
+      ],
+      "festivalLogos": [],
+      "behindTheScenes": [],
+      "workCategoryId": "a50bd929-f0e2-423c-b5d8-30e6fb51c7c5",
+      "year": "2025",
+      "titleEn": "雪中飞2025年度TVC",
+      "genre": "AIGC广告",
+      "videoUrl": "https://www.xinpianchang.com/a13628580?from=private_pwd&pwd=c87x 密码：c87x",
+      "poster": {
+        "id": "40ef9e5f-80e8-4fd7-a6bb-d812c89506f1",
+        "fileId": "d17446ce-05b4-4767-8455-08ee46990daa",
+        "role": "poster",
+        "url": "assets/d17446ce-05b4-4767-8455-08ee46990daa.jpg",
+        "crop": {
+          "x": 0.11047372316802369,
+          "y": 0,
+          "width": 0.8064396743153219,
+          "height": 0.80625,
+          "zoom": 1.24,
+          "aspectRatio": 1.7777777777777777
+        }
+      }
+    },
+    {
+      "id": "3a123971-80f7-4e90-afeb-70859d27eb67",
+      "order": 11,
+      "title": "远行",
+      "synopsis": "Tapnow 黑客松 x 爱XIA创  厦门站 铜奖",
+      "layoutVariant": "default",
+      "stills": [
+        {
+          "id": "eb39a485-5ad3-444f-8a65-7609ebef025b",
+          "fileId": "d02fcf30-b9ec-48ef-9dc3-4bf306a4824d",
+          "role": "still",
+          "url": "assets/d02fcf30-b9ec-48ef-9dc3-4bf306a4824d.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "9fec43f4-6cb9-496c-b6fd-83761e144ae0",
+          "fileId": "72cafe01-2dab-428d-a62e-795f2bd5ade7",
+          "role": "still",
+          "url": "assets/72cafe01-2dab-428d-a62e-795f2bd5ade7.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "0630ee8e-cfc0-4012-aef0-47f258727e13",
+          "fileId": "973cded4-934b-47e6-8480-61edeeafcecc",
+          "role": "still",
+          "url": "assets/973cded4-934b-47e6-8480-61edeeafcecc.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "67a5c183-b3ff-4905-96d9-3eb37ae1e54e",
+          "fileId": "6d767966-0b94-4bc3-9044-3f252e6c7459",
+          "role": "still",
+          "url": "assets/6d767966-0b94-4bc3-9044-3f252e6c7459.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "77f23393-d5b2-49e4-abfa-78f84efe99e0",
+          "fileId": "5a0d1d6b-eaf4-48d2-b1e6-13302fe124c5",
+          "role": "still",
+          "url": "assets/5a0d1d6b-eaf4-48d2-b1e6-13302fe124c5.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "94f24fd7-0a13-42bb-9b85-3d809d2a9bda",
+          "fileId": "82fbc097-f591-4a6e-a362-a528028210b2",
+          "role": "still",
+          "url": "assets/82fbc097-f591-4a6e-a362-a528028210b2.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        }
+      ],
+      "festivalLogos": [],
+      "behindTheScenes": [],
+      "workCategoryId": "ea9d8344-2f4d-4677-aa78-c1743e5965eb",
+      "titleEn": "A LONG JOURNEY",
+      "poster": {
+        "id": "2746cc5c-d876-4b21-a382-6e75ca1be762",
+        "fileId": "f9a59282-b6bd-4449-b391-3da092e2e172",
+        "role": "poster",
+        "url": "assets/f9a59282-b6bd-4449-b391-3da092e2e172.jpg",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1,
+          "zoom": 1,
+          "aspectRatio": 1.7777777777777777
+        }
+      },
+      "year": "2026",
+      "genre": "动画",
+      "videoUrl": "https://app.tapnow.ai/home/taptv/5/10b738b6-1509-49b2-9a6a-0ad2df314f59"
+    },
+    {
+      "id": "c7e5874c-bd5a-4cc0-b6f2-9e21e78321c7",
+      "order": 12,
+      "title": "我的枕头，会飞向杭州",
+      "synopsis": "受杭州市西湖文旅局委托，原路映画倾力打造的城市品牌动画长片。\n本项目将杭州城市文旅IP进行童话式转码，以“羽毛枕头”作为穿梭城市昼夜奇景的叙事符号，构建起一个充满温情的城市梦境",
+      "layoutVariant": "default",
+      "stills": [
+        {
+          "id": "be7fe349-146f-4b92-9970-aabcd84135b5",
+          "fileId": "a706db07-82d6-4b11-b10f-df6d48cea27f",
+          "role": "still",
+          "url": "assets/a706db07-82d6-4b11-b10f-df6d48cea27f.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "98ee27d4-a799-4133-a9d1-30e065fba908",
+          "fileId": "f545310a-b43e-472f-989b-d4d5b475bb6c",
+          "role": "still",
+          "url": "assets/f545310a-b43e-472f-989b-d4d5b475bb6c.jpg",
+          "crop": {
+            "x": 0.11787564766839378,
+            "y": 0,
+            "width": 0.862139156180607,
+            "height": 0.8621710526315789,
+            "zoom": 1.16,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "4e6bf8c2-fb81-4811-b6d6-f9e87dda3c63",
+          "fileId": "29cee9c1-cccb-464a-9e87-e1dec25468f5",
+          "role": "still",
+          "url": "assets/29cee9c1-cccb-464a-9e87-e1dec25468f5.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "5232f452-d0af-4c10-8123-f643f3909ab1",
+          "fileId": "dc73d300-302a-4342-b51e-97f06bc6b635",
+          "role": "still",
+          "url": "assets/dc73d300-302a-4342-b51e-97f06bc6b635.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "7eb10b36-8584-4a12-b7a1-430277ad6c86",
+          "fileId": "67756520-7cd3-489a-8b33-0a23d5ba1e77",
+          "role": "still",
+          "url": "assets/67756520-7cd3-489a-8b33-0a23d5ba1e77.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "21d85952-4f9b-4dbf-adf6-3c0d6a840b8b",
+          "fileId": "a71992e8-b0cb-4866-9f6b-fa8489f55c43",
+          "role": "still",
+          "url": "assets/a71992e8-b0cb-4866-9f6b-fa8489f55c43.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        }
+      ],
+      "festivalLogos": [],
+      "behindTheScenes": [],
+      "workCategoryId": "ea9d8344-2f4d-4677-aa78-c1743e5965eb",
+      "titleEn": "My Pillow Will Fly to Hangzhou",
+      "genre": "",
+      "logline": "一个因父母忙碌而倍感孤单的女孩，发现他的羽毛枕头能在夜里载着他飞行，由此开启了一段穿梭于杭州昼夜奇景的冒险，寻找名为“家”的终点。",
+      "poster": {
+        "id": "2c03ee62-4602-4356-a8b4-95abb8748d76",
+        "fileId": "dcbe2498-79de-4b8a-81f4-6c1d3a1453f5",
+        "role": "poster",
+        "url": "assets/dcbe2498-79de-4b8a-81f4-6c1d3a1453f5.jpg",
+        "crop": {
+          "x": 0.001827485380116959,
+          "y": 0,
+          "width": 0.998172514619883,
+          "height": 1,
+          "zoom": 1,
+          "aspectRatio": 1.7777777777777777
+        }
+      }
+    },
+    {
+      "id": "ebdbd730-3817-460b-8358-0c82fc1f3ccf",
+      "order": 13,
+      "title": "情绪腺体",
+      "synopsis": "",
+      "layoutVariant": "default",
+      "stills": [
+        {
+          "id": "7ddb777a-e7fc-44d6-8f80-b48a41da8357",
+          "fileId": "a6762375-16ca-40e9-8b2b-0d2461d7a213",
+          "role": "still",
+          "url": "assets/a6762375-16ca-40e9-8b2b-0d2461d7a213.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "8ea489cd-856e-44e2-83bf-0028dd5fd223",
+          "fileId": "1bf4c991-276e-4fcf-b709-7140e195b33e",
+          "role": "still",
+          "url": "assets/1bf4c991-276e-4fcf-b709-7140e195b33e.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "f5a1737b-99e9-4b9e-bdf4-ddbd8acade35",
+          "fileId": "eb381640-0627-49e2-91d5-ebdd2cf68e31",
+          "role": "still",
+          "url": "assets/eb381640-0627-49e2-91d5-ebdd2cf68e31.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "dec635cb-58a2-4cbe-a12e-3558d6ad3dd2",
+          "fileId": "42d2b782-64df-4aa7-a026-2f024a7ed1ac",
+          "role": "still",
+          "url": "assets/42d2b782-64df-4aa7-a026-2f024a7ed1ac.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "958be6e8-1d31-4c70-a11d-25f34e7df9de",
+          "fileId": "61d4230e-aa6f-4dcf-a3da-a89841ede7a8",
+          "role": "still",
+          "url": "assets/61d4230e-aa6f-4dcf-a3da-a89841ede7a8.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        },
+        {
+          "id": "50dd5e5d-a5f4-45b4-9eb2-4598d39de03d",
+          "fileId": "82addb7f-ac9b-4d10-a96f-6bc710cf1fa9",
+          "role": "still",
+          "url": "assets/82addb7f-ac9b-4d10-a96f-6bc710cf1fa9.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 1.7777777777777777
+          }
+        }
+      ],
+      "festivalLogos": [],
+      "behindTheScenes": [],
+      "workCategoryId": "ea9d8344-2f4d-4677-aa78-c1743e5965eb",
+      "titleEn": "CG动画",
+      "logline": "在未来，人类的情绪可以被提取为晶体，一位顶级的“情绪捕手”在目标身上首次捕获到“绝对悲伤”时，却发现这情绪的源头，竟是自己多年前一个无法挽回的决定。",
+      "poster": {
+        "id": "b14059c8-4968-49e5-a47e-6a02c0259076",
+        "fileId": "277b3e8f-59e4-4839-ba77-50a5539fe48c",
+        "role": "poster",
+        "url": "assets/277b3e8f-59e4-4839-ba77-50a5539fe48c.jpg",
+        "crop": {
+          "x": 0,
+          "y": 0.054365733113673806,
+          "width": 1,
+          "height": 0.8896210873146623,
+          "zoom": 1,
+          "aspectRatio": 1.7777777777777777
+        }
+      },
+      "year": "2025"
+    },
+    {
+      "id": "586bdd99-166f-40f2-8a7b-3a0496af8b42",
+      "order": 14,
+      "title": "我助女帝一统天下",
+      "synopsis": "大乾王朝末年，诸侯割据，朝廷名存实亡。隐世门阀传人秦长青（男主），因拒绝与权臣之女联姻遭致迫害，贬为边境流民。九死一生之际，他偶遇了隐瞒身份、正被政敌追杀的落魄九公主姬如雪（女主）。\n\n此时的姬如雪，母族被屠，势单力薄，空有鸿鹄之志却无立锥之地。秦长青看中其心性与帝王之相，决定以天下为棋局，化身幕后军师。他出谋划策，在暗中为姬如雪招兵买马、离间诸侯、执掌情报网络。\n\n从夺回边境兵权，到血洗京师夺取帝位，再到御驾亲征横扫八荒。世人只看到女帝姬如雪杀伐果断、一统天下，却不知每一步血雨腥风的背后，都有秦长青在暗中运筹帷幄。当天下大定、万国来朝之日，权臣们试图以“外臣夺权”之名弹劾秦长青，龙椅之上的女帝却直接摘下皇冠，在满朝文武面前，一步步走向那个立于阴影中的男人……",
+      "layoutVariant": "default",
+      "stills": [
+        {
+          "id": "52bbdff8-0f10-417a-b95d-5f3e43af89a3",
+          "fileId": "4b09e56c-bfbc-46d7-b6f3-55aa53897aea",
+          "role": "still",
+          "url": "assets/4b09e56c-bfbc-46d7-b6f3-55aa53897aea.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 0.5625
+          }
+        },
+        {
+          "id": "2f05e7cf-750f-421e-8e5c-86f9ad8e2d85",
+          "fileId": "9b56cc4d-b4a8-4ce8-ab9e-6dde18d873ea",
+          "role": "still",
+          "url": "assets/9b56cc4d-b4a8-4ce8-ab9e-6dde18d873ea.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 0.5625
+          }
+        },
+        {
+          "id": "061bd62d-1899-481b-a160-0d68bba46c32",
+          "fileId": "699cbaba-4547-4a07-b21a-1df3a5893622",
+          "role": "still",
+          "url": "assets/699cbaba-4547-4a07-b21a-1df3a5893622.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 0.5625
+          }
+        },
+        {
+          "id": "dda1e9a0-ac6f-45c9-b0b6-7f5d150ca044",
+          "fileId": "5553c6f6-9c2f-495b-a77c-3c967211bed3",
+          "role": "still",
+          "url": "assets/5553c6f6-9c2f-495b-a77c-3c967211bed3.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 0.5625
+          }
+        },
+        {
+          "id": "2f3a6786-3d90-4beb-84aa-325568756008",
+          "fileId": "63506d9a-f49d-40a2-852c-d62fd45b5c22",
+          "role": "still",
+          "url": "assets/63506d9a-f49d-40a2-852c-d62fd45b5c22.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 0.5625
+          }
+        },
+        {
+          "id": "6bfd2a7c-12fa-4c1f-89bb-6c13660e06f7",
+          "fileId": "05dcbb9f-4d05-491d-958b-061b7f4af8ee",
+          "role": "still",
+          "url": "assets/05dcbb9f-4d05-491d-958b-061b7f4af8ee.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 0.5625
+          }
+        },
+        {
+          "id": "4730d547-4b28-44b8-8c11-9efaddae6eb6",
+          "fileId": "4f5f2665-1683-4ce0-bd8b-e53f135438cd",
+          "role": "still",
+          "url": "assets/4f5f2665-1683-4ce0-bd8b-e53f135438cd.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 0.5625
+          }
+        },
+        {
+          "id": "01039505-d093-4032-b4a5-f5e11fd03379",
+          "fileId": "7a4605d1-fd71-46fe-9379-74bfa94d62df",
+          "role": "still",
+          "url": "assets/7a4605d1-fd71-46fe-9379-74bfa94d62df.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 0.5625
+          }
+        },
+        {
+          "id": "883b6d9d-3f9f-4d8e-9261-9129a7234bd3",
+          "fileId": "0d7f70b4-25a4-467f-87f3-7e5ce24c173a",
+          "role": "still",
+          "url": "assets/0d7f70b4-25a4-467f-87f3-7e5ce24c173a.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 0.5625
+          }
+        },
+        {
+          "id": "53133cf6-7e94-422c-8272-02f3be516645",
+          "fileId": "cda47638-bb51-4052-a771-8f185357b706",
+          "role": "still",
+          "url": "assets/cda47638-bb51-4052-a771-8f185357b706.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 0.5625
+          }
+        },
+        {
+          "id": "605af478-05ba-4892-ac6e-11b96ab353da",
+          "fileId": "74cc0858-5677-4c8f-ae53-d8b3c1e02b10",
+          "role": "still",
+          "url": "assets/74cc0858-5677-4c8f-ae53-d8b3c1e02b10.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 0.5625
+          }
+        },
+        {
+          "id": "b5abdade-8c9a-4332-a8b1-e49a82e57aeb",
+          "fileId": "45f329ae-4290-4555-bce7-7007cc59f1af",
+          "role": "still",
+          "url": "assets/45f329ae-4290-4555-bce7-7007cc59f1af.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 0.5625
+          }
+        }
+      ],
+      "festivalLogos": [],
+      "behindTheScenes": [],
+      "workCategoryId": "9b5f0135-9c92-4f43-a850-8ee3e4910077",
+      "logline": "世人皆以为我是裙带之臣，却不知这万金之躯的女帝，亦是我亲手扶上的王座。",
+      "genre": "男频权谋 / 历史逆袭 / 战神爽剧",
+      "credits": "上线平台： 咪咕视频\n全网累计播放量高达 3675万+次，强势登上咪咕短剧热播榜。",
+      "poster": {
+        "id": "86f20862-8c90-429e-9dd7-625460165c65",
+        "fileId": "861acaa9-64a0-447e-9bea-19128cd3fee2",
+        "role": "poster",
+        "url": "assets/861acaa9-64a0-447e-9bea-19128cd3fee2.jpg"
+      }
+    },
+    {
+      "id": "9125feee-6d09-4200-953c-136717898fe8",
+      "order": 15,
+      "title": "Chained to the Dragon: The King's Forbidden Pet",
+      "synopsis": "作为少女祭品被献给令人恐惧的龙王Ignar，无辜的Donna本以为迎接自己的是残忍的死亡。然而，她被带到了他与世隔绝的古堡——不是作为食物，而是作为他的专属宠物。被剥夺了自由的Donna，被迫卷入了一场令人恐惧却又让人沉醉的“支配与臣服”的游戏中。Ignar，一头拥有无上权力和黑暗癖好的野兽，要求她绝对的服从。在他的调教室里，他用皮革、丝绸和古老的魔法，一点点击溃她的防线，一种危险的灵魂羁绊开始形成。Donna发现她最大的危险不再是龙王的怒火，而是她自己正在觉醒的欲望。",
+      "layoutVariant": "default",
+      "stills": [
+        {
+          "id": "e81ef2fb-f04d-4e6f-a7b5-5f615c6edfce",
+          "fileId": "33b161c2-3ac4-4d53-a6c4-678dc6f5e8d2",
+          "role": "still",
+          "url": "assets/33b161c2-3ac4-4d53-a6c4-678dc6f5e8d2.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 0.5625
+          }
+        },
+        {
+          "id": "c3b52045-6262-4421-9329-1bbd037b553f",
+          "fileId": "8ceed303-1345-4dd9-ba82-4016c3e46345",
+          "role": "still",
+          "url": "assets/8ceed303-1345-4dd9-ba82-4016c3e46345.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 0.5625
+          }
+        },
+        {
+          "id": "b28274f7-43cd-4fbc-8643-274d79f64692",
+          "fileId": "396b20e2-c3d0-4c77-8843-d84c102479df",
+          "role": "still",
+          "url": "assets/396b20e2-c3d0-4c77-8843-d84c102479df.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 0.5625
+          }
+        },
+        {
+          "id": "252fa744-1324-4ed8-b476-33fce4db6f93",
+          "fileId": "c3ca03f2-00ed-4aa4-8883-84e3f2ae36a4",
+          "role": "still",
+          "url": "assets/c3ca03f2-00ed-4aa4-8883-84e3f2ae36a4.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 0.5625
+          }
+        },
+        {
+          "id": "fa91ee70-1cc4-47af-bbc7-af1b593a820c",
+          "fileId": "85102dfe-26b3-4795-90d0-30109e92e9e0",
+          "role": "still",
+          "url": "assets/85102dfe-26b3-4795-90d0-30109e92e9e0.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 0.5625
+          }
+        },
+        {
+          "id": "ca3da702-6463-4438-a6d8-7d2f6250dc88",
+          "fileId": "046c37c3-4822-419a-bf08-adb7d6ab1792",
+          "role": "still",
+          "url": "assets/046c37c3-4822-419a-bf08-adb7d6ab1792.jpg",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "aspectRatio": 0.5625
+          }
+        }
+      ],
+      "festivalLogos": [],
+      "behindTheScenes": [],
+      "workCategoryId": "9b5f0135-9c92-4f43-a850-8ee3e4910077",
+      "year": "2026",
+      "genre": "女频/情欲/奇幻",
+      "poster": {
+        "id": "f5eeb58b-e682-4969-bc21-c93a7ee48317",
+        "fileId": "f258ef90-0a49-4e26-82f1-ae39e7f02005",
+        "role": "poster",
+        "url": "assets/f258ef90-0a49-4e26-82f1-ae39e7f02005.jpg"
+      },
+      "credits": "登录平台： AnyReel\n播放成绩： 依托全剧超 15M 独立观众的庞大基数，一举斩获 AnyReel 全站排名第三的瞩目成绩。"
+    },
+    {
+      "id": "797bc4b2-a228-4c8d-be5a-8a7f2b0ffe93",
+      "order": 16,
+      "title": "HUSSCOARD: The Secret Husband",
+      "synopsis": "她曾是流落街头的落魄千金，却在权势滔天的豪门继承人遭遇暗算时出手相救，两人被迫隐婚。当她顶着世俗的嘲讽、身穿高定礼服惊艳亮相晚宴时，原本冷酷的丈夫却将她死死护在怀里。然而，随着少年时期的初恋白月光带着秘密回国，以及环绕在她身边的深情骑士，一场关于财富、背叛与真爱的豪门修罗场正式拉开帷幕。她曾是流落街头的落魄千金，却在权势滔天的豪门继承人遭遇暗算时出手相救，两人被迫隐婚。当她顶着世俗的嘲讽、身穿高定礼服惊艳亮相晚宴时，原本冷酷的丈夫却将她死死护在怀里。然而，随着少年时期的初恋白月光带着秘密回国，以及环绕在她身边的深情骑士，一场关于财富、背叛与真爱的豪门修罗场正式拉开帷幕。",
+      "layoutVariant": "default",
+      "stills": [],
+      "festivalLogos": [],
+      "behindTheScenes": [],
+      "workCategoryId": "9b5f0135-9c92-4f43-a850-8ee3e4910077",
+      "logline": "",
+      "genre": "豪门恩怨 / 隐婚逆袭 / 追爱修罗场",
+      "year": "2026",
+      "poster": {
+        "id": "254bc5cc-033a-4039-ae95-241caf0c1cc4",
+        "fileId": "f8bf0a8e-80fd-4e00-a499-05695738630b",
+        "role": "poster",
+        "url": "assets/f8bf0a8e-80fd-4e00-a499-05695738630b.jpg"
+      },
+      "credits": "登录平台： ReelShort\n\n播放成绩： 上线首周单集最高播放量一举突破 45.5万 次，斩获北美区周榜亚军。",
+      "videoUrl": "https://share.anyreel.app/share/anyreel?v=20251218&seriesId=6a0efb70274dd051b10254bf&episoder=1"
+    },
+    {
+      "id": "ad384911-81a5-4815-9eee-5d95b78c7e9d",
+      "order": 17,
+      "title": "The Laboratory",
+      "synopsis": "在冰冷、阴暗且危机四伏的废弃地下实验室中，两个不同阵营、命运多舛的灵魂意外相遇。四周是冰冷的钢铁和未知的变异危险，但在霓虹般的红蓝微光下，他们无法自拔地紧紧相拥。面对外界的追杀与生存的残酷考验，他们能否打破宿命的枷锁，用仅存的体温救赎彼此，在废墟中开出真爱之花？",
+      "layoutVariant": "default",
+      "stills": [],
+      "festivalLogos": [],
+      "behindTheScenes": [],
+      "workCategoryId": "9b5f0135-9c92-4f43-a850-8ee3e4910077",
+      "genre": "末日废土 / 禁忌之恋 / 救赎虐恋",
+      "poster": {
+        "id": "9da8a9d9-2025-45bc-9bdf-4417c1d03c94",
+        "fileId": "2184276e-4cc9-4aca-85cf-fc15ec35d50f",
+        "role": "poster",
+        "url": "assets/2184276e-4cc9-4aca-85cf-fc15ec35d50f.jpg"
+      }
+    },
+    {
+      "id": "5809f190-b447-460e-b1e1-cb3ed38e485a",
+      "order": 18,
+      "title": "Too Late to Regret",
+      "synopsis": "",
+      "layoutVariant": "default",
+      "stills": [],
+      "festivalLogos": [],
+      "behindTheScenes": [],
+      "workCategoryId": "9b5f0135-9c92-4f43-a850-8ee3e4910077",
+      "year": "2026",
+      "genre": "大女主爽剧 /华丽蜕变",
+      "logline": "“现在想让我回头？太晚了。” 曾经为了爱情卑微隐忍的她，在被豪门前夫冷落流产后决然离去。五年后，她身穿一袭惊艳绝伦的露背黑色晚礼服、涂着高调红唇重返名利场，成为身价千亿的顶级女王。当那个曾经高高在上的男人在灯火阑珊处红着眼眶、卑微地试图挽留她时，她只是优雅地留下一个绝美的背影——有些错过，注定是一辈子的惩罚。",
+      "credits": "登录平台： FlexShort\n\n播放成绩： 核心集数付费率高达 58.5%，创下平台单日充值流水新高。",
+      "poster": {
+        "id": "8793ee7b-e26e-428f-afbb-31be5d13acd2",
+        "fileId": "efcb45b3-8f17-42b2-b3ca-0048400c2fa0",
+        "role": "poster",
+        "url": "assets/efcb45b3-8f17-42b2-b3ca-0048400c2fa0.jpg"
+      }
+    },
+    {
+      "id": "1bce01bb-4ca4-4670-9658-b6c0d08b5e74",
+      "order": 19,
+      "title": "Alone in the Night",
+      "synopsis": "霓虹闪烁的深夜街头，豪车之内空气稀薄。面对步步紧逼、眼神中带着偏执与占有欲的成熟男人，她无处可逃，只能伸出颤抖的手抵住他的胸膛。这是一场游走在道德与欲望边缘的危险游戏，两人在暗夜中博弈、拉扯。明明知道靠近彼此就会被灼伤，却在孤独的都市黑夜里，像飞蛾扑火般纠缠不清，谁先动心，谁就输了。",
+      "layoutVariant": "default",
+      "stills": [],
+      "festivalLogos": [],
+      "behindTheScenes": [],
+      "workCategoryId": "9b5f0135-9c92-4f43-a850-8ee3e4910077",
+      "year": "2026",
+      "genre": "都市熟龄 / 危险关系 / 伪骨科/相爱相杀",
+      "logline": "",
+      "credits": "登录平台： AnyReel\n播放成绩： 长期稳居科幻爱情类榜单前三，全球累计播放量已顺利突破 6M。",
+      "poster": {
+        "id": "8514ce7c-ec55-4a07-ab33-6d84987243c1",
+        "fileId": "71dddbc1-178f-4066-9d55-6476c32ef3b4",
+        "role": "poster",
+        "url": "assets/71dddbc1-178f-4066-9d55-6476c32ef3b4.jpg"
+      }
+    }
+  ],
+  "website": {
+    "heroLabel": "无限生成的世界，原路探索的影像",
+    "heroSubtitle": "Founded by  披萨Person\n一家以 AIGC 为核心引擎的影像生产实验室，致力于通过工业化流程，重构电影叙事的生产边界。",
+    "siteTitle": "披萨Pusen",
+    "heroImage": {
+      "id": "465694db-a1e8-433e-8136-bd787b2b9892",
+      "fileId": "f4cd8584-6a51-421b-9136-609cebda2b7c",
+      "role": "hero",
+      "url": "assets/f4cd8584-6a51-421b-9136-609cebda2b7c.jpg",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 0.998172514619883,
+        "height": 1,
+        "zoom": 0.58,
+        "aspectRatio": 1.7777777777777777
+      }
+    },
+    "showreelUrl": "",
+    "stats": [
+      {
+        "id": "da840dd3-63c9-4572-9981-e3e98f6648cc",
+        "number": "—",
+        "label": "完成作品"
+      },
+      {
+        "id": "03237b56-89e6-4f12-853b-95dfb40897a7",
+        "number": "—",
+        "label": "电影节展映"
+      },
+      {
+        "id": "31a4f305-008e-4fbe-9071-4567b008d2cc",
+        "number": "—",
+        "label": "荣誉记录"
+      }
+    ],
+    "visualStyle": [
+      {
+        "id": "3ca31eea-b2cd-42e6-9d5e-2d81051ca0c7",
+        "title": "动画 Animation",
+        "body": "我们致力于打造高审美、强情感共鸣的动画叙事。我们擅长将品牌精神与城市文化转化为童话式的视觉符号，利用成熟的工业化流程构建具有超现实感染力的动态梦境"
+      },
+      {
+        "id": "9294a177-1dd1-4078-ba49-8b7a41675e81",
+        "title": "剧情片  Narrative Films",
+        "body": "在剧情片领域，我们追求影像语言与情感经验的极致融合。从现实主义的深层挖掘和对叙事节奏的打磨，团队以导演制为核心，作品屡获国际权威电影节认可，证明了我们在长叙事领域的专业创作水准。"
+      },
+      {
+        "id": "f26b9cb8-0f85-4b83-89b0-72f87b8b22a6",
+        "title": "AIGC",
+        "body": "作为行业内最早期的 AIGC 影像先行者，我完整见证了算法视觉从粗犷生成到工业化落地的全周期演变。 我希望不止于工具的使用，我们致力于构建以影像叙事为核心的底层技术矩阵。从前沿影像生成架构的深度探索，到通过 Vibe Coding 与 AI Agents 构建全栈式创意工具链"
+      },
+      {
+        "id": "118d7b34-8ac8-41a2-86c0-bc47f12ef48e",
+        "title": "TVC",
+        "body": "我们为商业客户提供兼具前沿科技感与情感温度的定制方案。我们能将宏大的技术叙事转化为可感知的视觉体验，为科技巨头及政务机构提供从概念预演到高质量成片的一站式交付。"
+      }
+    ],
+    "socialLinks": [
+      {
+        "id": "2ec905b3-7a89-4139-a08a-b8dfbb9eba99",
+        "label": "新片场",
+        "url": "https://www.xinpianchang.com/u15805214?from=share&xpcApp=xpc&channel=link&type=URL"
+      },
+      {
+        "id": "b781d472-f385-46b9-870c-0f76a384c7ac",
+        "label": "小红书",
+        "url": "https://xhslink.com/m/2FKL9uRf7dO"
+      }
+    ],
+    "clients": {
+      "title": "合作客群",
+      "description": "中国驻英国大使馆 / 杭州文化广播电视台/字节跳动 \n芒果TV /腾讯视频 \n\nCapCut  /  可灵Kling  /  TapNow  /  LibLib  /  新元素音乐  /  上海登予文化 / 智元机器人\n\nMomentFactory (加拿大视效公司)   / Berklee College of Music (伯克利音乐学院)",
+      "logos": []
+    },
+    "team": {
+      "title": "创始团队",
+      "members": [
+        {
+          "id": "20184569-ea26-4d55-9680-759069928208",
+          "name": "披萨Person（汤普森）",
+          "role": "导演",
+          "bio": "独立电影人 / 编剧 / AIGC视觉艺术家 / 摄影指导 / AIGC创作者/AFMG 亚洲独立电影协会会员 "
+        },
+        {
+          "id": "3da75a9a-8a5f-41b6-9b40-31eb398dbf40",
+          "name": "GALI",
+          "role": "摄影指导",
+          "bio": ""
+        },
+        {
+          "id": "1013ba35-33de-428b-a1ac-cb9cd7877158",
+          "name": "恩佐",
+          "role": "剪辑指导",
+          "bio": ""
+        },
+        {
+          "id": "71d1bbf0-1ba0-4d06-a6ba-bd9ab2f66e15",
+          "name": "",
+          "role": "",
+          "bio": ""
+        }
+      ]
+    },
+    "sectionLayout": [
+      {
+        "id": "hero",
+        "enabled": true,
+        "title": "首页 Hero"
+      },
+      {
+        "id": "team",
+        "enabled": false,
+        "navLabel": "创始团队",
+        "title": "创始团队"
+      },
+      {
+        "id": "about",
+        "enabled": true,
+        "navLabel": "简介",
+        "title": "关于导演",
+        "labelEn": "About"
+      },
+      {
+        "id": "awards",
+        "enabled": true,
+        "navLabel": "荣誉",
+        "title": "荣誉奖项",
+        "labelEn": "Recognition"
+      },
+      {
+        "id": "style",
+        "enabled": true,
+        "navLabel": "创作版图",
+        "title": "创作版图",
+        "labelEn": "Visual Language"
+      },
+      {
+        "id": "films",
+        "enabled": true,
+        "navLabel": "作品",
+        "title": "精选作品",
+        "labelEn": "Selected Works"
+      },
+      {
+        "id": "clients",
+        "enabled": true,
+        "navLabel": "合作客群",
+        "title": "合作客群"
+      },
+      {
+        "id": "contact",
+        "enabled": true,
+        "navLabel": "联系",
+        "title": "合作联系",
+        "labelEn": "Get in Touch"
+      }
+    ],
+    "workCategories": [
+      {
+        "id": "467d2931-be4b-4884-8cc8-9644aa762e76",
+        "order": 0,
+        "title": "实拍电影",
+        "enabled": true,
+        "layout": "landscape"
+      },
+      {
+        "id": "36748623-a785-4a4d-94cb-c0038b56ba64",
+        "order": 1,
+        "title": "AIGC",
+        "enabled": true,
+        "layout": "landscape"
+      },
+      {
+        "id": "a50bd929-f0e2-423c-b5d8-30e6fb51c7c5",
+        "order": 2,
+        "title": "TVC",
+        "enabled": true,
+        "layout": "landscape"
+      },
+      {
+        "id": "ea9d8344-2f4d-4677-aa78-c1743e5965eb",
+        "order": 3,
+        "title": "动画",
+        "enabled": true,
+        "layout": "landscape"
+      },
+      {
+        "id": "9b5f0135-9c92-4f43-a850-8ee3e4910077",
+        "order": 4,
+        "title": "AI真人剧",
+        "enabled": true,
+        "layout": "portrait"
+      }
+    ]
+  },
+  "updatedAt": "2026-06-17T10:59:35.152Z"
+}
